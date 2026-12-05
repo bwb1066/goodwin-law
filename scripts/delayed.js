@@ -1,10 +1,10 @@
 import { getMetadata } from './aem.js';
 
-// Brand Concierge widget. Configuration is driven entirely by AEM DA page
+// Brand Chat widget. Configuration is driven entirely by AEM DA page
 // metadata (concierge-url / concierge-key / concierge-site), so authors can
 // enable/point the widget without a code change. The widget is served from the
 // consolidated gizmo repo and renders its own trigger + styles.
-const WIDGET_URL = 'https://bwb1066.github.io/brand-concierge/widget/brand-concierge.js';
+const WIDGET_URL = 'https://bwb1066.github.io/brand-chat/widget/brand-chat.js';
 const WIDGET_BASE = WIDGET_URL.replace(/[^/]+$/, '');
 
 async function loadConcierge() {
